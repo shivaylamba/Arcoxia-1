@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Battle Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pokemon Battle Arena</h1>
+        </header>
+        
+        <div class="battle-area">
+            <!-- Opponent's side -->
+            <div class="opponent-side">
+                <div class="pokemon-info opponent-pokemon">
+                    <div class="pokemon-name">Opponent's Pokemon</div>
+                    <div class="hp-bar">
+                        <div class="hp-fill"></div>
+                    </div>
+                    <div class="hp-text">HP: 100/100</div>
+                    <div class="pokemon-sprite"></div>
+                </div>
+            </div>
+            
+            <!-- Battle field -->
+            <div class="battle-field">
+                <div class="field-effects"></div>
+                <div class="battle-log">
+                    <div class="log-content"></div>
+                </div>
+            </div>
+            
+            <!-- Player's side -->
+            <div class="player-side">
+                <div class="pokemon-info player-pokemon">
+                    <div class="pokemon-sprite"></div>
+                    <div class="hp-text">HP: 100/100</div>
+                    <div class="hp-bar">
+                        <div class="hp-fill"></div>
+                    </div>
+                    <div class="pokemon-name">Your Pokemon</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Battle controls -->
+        <div class="battle-controls">
+            <div class="turn-indicator">Your Turn</div>
+            <div class="move-buttons">
+                <button class="move-btn" data-move="tackle">Tackle</button>
+                <button class="move-btn" data-move="ember">Ember</button>
+                <button class="move-btn" data-move="watergun">Water Gun</button>
+                <button class="move-btn" data-move="quickattack">Quick Attack</button>
+            </div>
+            <div class="switch-buttons">
+                <button class="switch-btn" data-pokemon="1">Switch to Charmander</button>
+                <button class="switch-btn" data-pokemon="2">Switch to Bulbasaur</button>
+                <button class="switch-btn" data-pokemon="3">Switch to Squirtle</button>
+            </div>
+        </div>
+        
+        <!-- Team display -->
+        <div class="team-display">
+            <h3>Your Team</h3>
+            <div class="team">
+                <div class="team-member active" data-pokemon="1">
+                    <div class="pokemon-name">Charmander</div>
+                    <div class="hp-bar-small">
+                        <div class="hp-fill-small"></div>
+                    </div>
+                    <div class="hp-text-small">HP: 100/100</div>
+                </div>
+                <div class="team-member" data-pokemon="2">
+                    <div class="pokemon-name">Bulbasaur</div>
+                    <div class="hp-bar-small">
+                        <div class="hp-fill-small"></div>
+                    </div>
+                    <div class="hp-text-small">HP: 100/100</div>
+                </div>
+                <div class="team-member" data-pokemon="3">
+                    <div class="pokemon-name">Squirtle</div>
+                    <div class="hp-bar-small">
+                        <div class="hp-fill-small"></div>
+                    </div>
+                    <div class="hp-text-small">HP: 100/100</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
